@@ -1,0 +1,74 @@
+---
+title: "A year of working with AI"
+description: "Working title. Two sentences for the blog index and social previews."
+author:
+  - name: "Joseph A. Bulbulia"
+    orcid: "0000-0002-5861-2056"
+    affiliation: "OTTO Lab, Te Herenga Waka — Victoria University of Wellington"
+    url: "../../team.qmd"
+date: "2026-12-06"
+categories:
+  - ai
+  - software
+image: contributions-calendar-light.png
+image-alt: "Four rows of daily activity squares, one row per year from 2023 to 2026; the 2026 row is far darker than the rest."
+citation: false
+draft: true
+---
+
+<!-- opening: how quickly this changed, and that it is still changing -->
+
+::: {.light-content}
+![Daily GitHub contributions recorded under my account, 2023 to 6 December 2026. Each square is a day; darker squares mark more commits, pull requests, issues and reviews, including work in private repositories. From mid-2025, AI agents made many of these commits under my direction. The rise shows how much work passed through my account, not how much code I wrote myself. Data: GitHub contribution calendar.](contributions-calendar-light.png){fig-alt="Four GitHub-style calendars of daily contributions, one per year from 2023 to 2026. Totals are 683, 1,826, 2,357 and 9,596. The 2026 row darkens steadily from mid-year."}
+:::
+
+::: {.dark-content}
+![Daily GitHub contributions recorded under my account, 2023 to 6 December 2026. Each square is a day; darker squares mark more commits, pull requests, issues and reviews, including work in private repositories. From mid-2025, AI agents made many of these commits under my direction. The rise shows how much work passed through my account, not how much code I wrote myself. Data: GitHub contribution calendar.](contributions-calendar-dark.png){fig-alt="Four GitHub-style calendars of daily contributions, one per year from 2023 to 2026. Totals are 683, 1,826, 2,357 and 9,596. The 2026 row darkens steadily from mid-year."}
+:::
+
+## Mid-2025: two steps forward, one step back
+
+<!-- claude in the command line; the san diego causal inference workshop; buggy models -->
+
+## Late 2025: religionmap.org
+
+<!-- nick young's 2017 prototype; opus 4.5 and codex; the backend before christmas; small rust utilities -->
+
+![The project's landing page in August 2025, rebuilt from the repository's history.](religionmap-aug-2025.png){fig-alt="A text-heavy landing page titled Places of Worship Mapping Project, with summary statistics and application cards."}
+
+![religionmap.org in December 2026.](religionmap-dec-2026.png){fig-alt="An interactive map of New Zealand with places of worship shown as coloured dots, a welcome panel and map controls."}
+
+## 2026: from tool to collaborator
+
+<!-- q1: fewer hallucinations, code prepared for deposit, advisers across fields -->
+<!-- opus 4.8 and reliefmap; fable; sol, astra; opus 5.5; neon -->
+
+::: {.light-content}
+![Monthly GitHub contributions, January 2024 to December 2026. December 2026 counts only the first six days. As in the calendar above, the counts include commits that AI agents made under my direction. Dashed lines mark model releases mentioned in the text.](contributions-monthly-light.png){fig-alt="Bar chart of monthly GitHub contributions from January 2024 to December 2026, flat near 100 to 350 a month until early 2026, then rising past 1,000 a month from June 2026. Dashed lines mark Opus 4.5 in November 2025, Astra in August 2026 and Neon in December 2026."}
+:::
+
+::: {.dark-content}
+![Monthly GitHub contributions, January 2024 to December 2026. December 2026 counts only the first six days. As in the calendar above, the counts include commits that AI agents made under my direction. Dashed lines mark model releases mentioned in the text.](contributions-monthly-dark.png){fig-alt="Bar chart of monthly GitHub contributions from January 2024 to December 2026, flat near 100 to 350 a month until early 2026, then rising past 1,000 a month from June 2026. Dashed lines mark Opus 4.5 in November 2025, Astra in August 2026 and Neon in December 2026."}
+:::
+
+![reliefmap.info, a side project mapping public toilets and their wheelchair access from OpenStreetMap.](reliefmap-dec-2026.png){fig-alt="A map of New Zealand dotted with public toilets, coloured by wheelchair access, with a welcome panel explaining the colours."}
+
+## Swimming with dolphins
+
+<!-- margot-rs; the religionmap orchestration; code preregistrations -->
+
+::: {.light-content}
+![margot-rs against the R lmtp package on the same synthetic longitudinal estimation task, by learner library. Each bar is the R value divided by the Rust value. See the [margot-rs validation notes](https://go-bayes.github.io/margot-rs/validation.html).](margot-rs-speedup-light.png){fig-alt="Two horizontal bar charts comparing margot-rs with R. Wall-clock speed-ups range from 17 times to 35 times; peak memory reductions range from 56 times to 106 times, by learner library."}
+:::
+
+::: {.dark-content}
+![margot-rs against the R lmtp package on the same synthetic longitudinal estimation task, by learner library. Each bar is the R value divided by the Rust value. See the [margot-rs validation notes](https://go-bayes.github.io/margot-rs/validation.html).](margot-rs-speedup-dark.png){fig-alt="Two horizontal bar charts comparing margot-rs with R. Wall-clock speed-ups range from 17 times to 35 times; peak memory reductions range from 56 times to 106 times, by learner library."}
+:::
+
+## Most people still think AI writes emails
+
+<!-- search, emails and memos as the least interesting use; students; institutions such as peer review -->
+
+## What we have not worked out
+
+<!-- open questions and new risks: a closing note of foreboding -->
