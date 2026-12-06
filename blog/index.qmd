@@ -1,0 +1,26 @@
+---
+title: "Blog"
+subtitle: "Notes on causal inference, longitudinal psychology, open-source methods, AI, and student research from the OTTO Lab."
+body-classes: blog-index
+toc: false
+code-tools: false
+page-layout: full
+title-block-banner: false
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title, author]
+  filter-ui: true
+  fields: [image, date, title, author, reading-time, categories, description]
+  date-format: "D MMMM YYYY"
+  image-align: right
+  image-height: "150px"
+  page-size: 15
+  feed:
+    title: "OTTO Lab Blog"
+    description: "Notes on causal inference, longitudinal psychology, open-source methods, AI, and student research from the OTTO Lab."
+---
+
+<p class="blog-feed-line">Subscribe via <a href="index.xml">RSS</a> · Looking for formal paper summaries? Visit <a href="../reports.qmd">Reports</a> or lab updates on <a href="../news.qmd">News</a>.</p>

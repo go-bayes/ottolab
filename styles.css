@@ -257,10 +257,10 @@ pre, code, kbd, samp {
   text-transform: uppercase;
 }
 
-/* the bar collapses below xl (_quarto.yml); keep the link padding quarto gives navbar-expand-lg */
+/* the bar collapses below xl (_quarto.yml); keep the link padding compact so all items sit on one line */
 .navbar-expand-xl .navbar-nav .nav-link {
-  padding-left: 0.6rem;
-  padding-right: 0.6rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }
 
 /* quarto moves search to the end of an expanded bar from lg up; while the bar is
@@ -1829,4 +1829,288 @@ img.otto-plate {
   .otto-404 .column {
     width: 100% !important;
   }
+}
+
+/* ========== BLOG ========== */
+/* print-editorial listing and post styling for kōwhai night and day */
+body.blog-index #title-block-header {
+  margin-bottom: 1.25rem;
+}
+
+body.blog-index #title-block-header .subtitle {
+  font-family: var(--body);
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+  max-width: var(--prose-max-width);
+  margin-top: 0.5rem;
+}
+
+.blog-feed-line {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  margin: 0 0 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--hair-soft);
+  max-width: none;
+}
+
+/* sort and filter bar */
+.quarto-listing-actions,
+.listing-actions-group {
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.listing-actions-group .input-group-text {
+  background-color: var(--card);
+  border-color: var(--hair);
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.listing-actions-group .form-select,
+.listing-actions-group .form-control {
+  background-color: var(--card);
+  border-color: var(--hair);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+}
+
+.listing-actions-group .form-select:focus,
+.listing-actions-group .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+/* editorial post rows */
+div.quarto-post {
+  border-bottom: 1px solid var(--hair-soft);
+  padding: 1.75rem 0;
+  margin-bottom: 0;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+div.quarto-post:first-child {
+  padding-top: 0.5rem;
+}
+
+div.quarto-post .body h3.listing-title {
+  font-family: var(--display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.18;
+  margin-top: 0;
+  margin-bottom: 0.45rem;
+}
+
+div.quarto-post .body h3.listing-title a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+div.quarto-post .body h3.listing-title a:hover {
+  color: var(--accent);
+}
+
+div.quarto-post .listing-description {
+  font-family: var(--body);
+  font-size: 0.98rem;
+  line-height: 1.58;
+  color: var(--ink-soft);
+  margin-top: 0.5rem;
+}
+
+div.quarto-post .listing-description a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+div.quarto-post .listing-description a:hover {
+  color: var(--ink);
+}
+
+div.quarto-post .thumbnail a {
+  border-bottom: none;
+}
+
+body.blog-post a.quarto-title-author-orcid {
+  border-bottom: none;
+}
+
+body.blog-post a.quarto-title-author-orcid::after {
+  display: none;
+}
+
+div.quarto-post .metadata {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+}
+
+div.quarto-post .metadata a {
+  color: var(--ink-faint);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+div.quarto-post .metadata .listing-date {
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+div.quarto-post .metadata .listing-author {
+  color: var(--ink-soft);
+  margin-bottom: 0.25rem;
+}
+
+div.quarto-post .metadata .listing-reading-time {
+  color: var(--ink-faint);
+}
+
+/* category chips on listing rows and blog post headers */
+div.quarto-post .listing-categories,
+.quarto-title .quarto-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.55rem 0 0.65rem;
+  padding: 0;
+}
+
+div.quarto-post .listing-categories .listing-category,
+.quarto-title .quarto-categories .quarto-category {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 1px solid var(--hair-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.18rem 0.5rem;
+  opacity: 1;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+div.quarto-post .listing-categories .listing-category:hover,
+.quarto-title .quarto-categories .quarto-category:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* optional thumbnails: framed cleanly when present, collapsed when omitted */
+div.quarto-post .thumbnail img.thumbnail-image {
+  border: 1px solid var(--hair-soft);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  width: 100%;
+}
+
+div.quarto-post .thumbnail:has(.listing-item-img-placeholder),
+div.quarto-post .thumbnail:empty {
+  display: none;
+}
+
+/* category sidebar */
+.quarto-listing-category-title {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.quarto-listing-category {
+  border-left: 1px solid var(--hair-soft);
+  padding-left: 0.9rem;
+}
+
+.quarto-listing-category .category {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  padding: 0.2rem 0;
+  cursor: pointer;
+}
+
+.quarto-listing-category .category:hover,
+.quarto-listing-category .category.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.quarto-listing-category .quarto-category-count {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-faint);
+}
+
+/* individual blog posts */
+body.blog-post #title-block-header {
+  border-bottom: 1px solid var(--hair-soft);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+body.blog-post #title-block-header .description {
+  font-family: var(--body);
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: var(--prose-max-width);
+  margin-top: 0.75rem;
+}
+
+body.blog-post .quarto-title-meta {
+  margin-top: 1.25rem;
+}
+
+body.blog-post .quarto-title-meta-heading {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+body.blog-post .quarto-title-meta-contents {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+body.blog-post .quarto-title-meta-contents p {
+  margin-bottom: 0.15rem;
+}
+
+/* quarto video shortcode framed to match .video-embed */
+.quarto-video {
+  margin: 1.5rem 0 2.5rem;
+  border: 1px solid var(--hair-soft);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--card);
+}
+
+/* empty listing state before first post is published */
+body.blog-index .listing-no-matching {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  padding: 1.5rem 0;
 }

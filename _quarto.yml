@@ -5,9 +5,12 @@ project:
     - fonts
     - .nojekyll
     - CNAME
+    - favicon.svg
+    - apple-touch-icon.png
 
 website:
   title: "OTTO Lab"
+  favicon: favicon.svg
   site-url: https://ottolab.nz/
   repo-url: https://github.com/go-bayes/ottolab
   description: "Observational Target Trial Operations (OTTO), School of Psychological Sciences, Te Herenga Waka - Victoria University of Wellington"
@@ -33,6 +36,8 @@ website:
         href: news.qmd
       - text: "Reports"
         href: reports.qmd
+      - text: "Blog"
+        href: blog/index.qmd
       - text: "Presentations"
         menu:
           - text: "All Presentations"
@@ -67,6 +72,9 @@ format:
       light: a11y
       dark: gruvbox
     css: styles.css
+    include-in-header:
+      text: |
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     toc: true
     toc-depth: 3
     toc-location: right

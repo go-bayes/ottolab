@@ -1,0 +1,12 @@
+# shared defaults for all blog posts under blog/
+# blog/index.qmd overrides body-classes, toc, and page-layout for the listing page.
+
+freeze: auto
+body-classes: blog-post
+title-block-banner: false
+date-format: "D MMMM YYYY"
+toc: true
+toc-depth: 3
+code-tools: false
+comments: false
+draft-mode: unlinked
