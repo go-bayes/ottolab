@@ -99,6 +99,11 @@ Joseph Bulbulia's complete publication record is maintained on [ORCID](https://o
   R package version 0.2.3, License: CC BY 4.0, 2024  
   [Package Website](https://go-bayes.github.io/margot/) | [DOI](https://doi.org/10.5281/zenodo.10907724)
 
+- **`margot-rs`: Longitudinal modified treatment policy (LMTP) estimation in Rust, with an R client**  
+  J. A. Bulbulia  
+  Version 0.6.0 (alpha), License: MIT, 2026  
+  [Package Website](https://go-bayes.github.io/margot-rs/) | [GitHub](https://github.com/go-bayes/margot-rs) | [DOI](https://doi.org/10.5281/zenodo.24764991)
+
 ## Working Papers
 
 Visit our [GitHub](https://github.com/go-bayes) for preprints and working papers.

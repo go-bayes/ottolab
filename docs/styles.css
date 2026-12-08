@@ -432,11 +432,6 @@ strong, b {
   color: var(--ink);
 }
 
-.hero-text {
-  margin: 1.75rem 0 0;
-  max-width: var(--prose-max-width);
-}
-
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -700,14 +695,13 @@ strong, b {
   .home .hero {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 21rem;
-    grid-template-rows: auto auto auto 1fr auto auto;
+    grid-template-rows: auto auto auto 1fr auto;
     grid-template-areas:
       "aff dag"
       "title dag"
       "desc dag"
       "lede dag"
-      "actions actions"
-      "text .";
+      "actions actions";
     column-gap: 3rem;
     margin-right: -13rem;
   }
@@ -717,7 +711,6 @@ strong, b {
   .home .hero > .hero-descriptor { grid-area: desc; }
   .home .hero > .hero-lede { grid-area: lede; }
   .home .hero > .hero-actions { grid-area: actions; }
-  .home .hero > .hero-text { grid-area: text; }
 
   .home .hero > .hero-dag {
     grid-area: dag;

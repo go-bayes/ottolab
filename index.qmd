@@ -15,7 +15,6 @@ toc: false
 <a href="resources.qmd" class="btn btn-secondary">Resources</a>
 <a href="mailto:joseph.bulbulia@vuw.ac.nz" class="btn btn-secondary">Email Joseph Bulbulia</a>
 </div>
-<p class="hero-text">Causal inference from observational data requires assumptions. One of these is the assumption of no unmeasured confounding, also called the exchangeability assumption. To treat an observed assignment as "as good as random", there must be no residual association between the treatment and potential outcome after we have included a set of measured covariates. Because this assumption cannot be tested, we run sensitivity analyses.</p>
 
 ```{=html}
 <figure class="hero-dag" id="hero-dag">
@@ -115,7 +114,7 @@ Bulbulia (2024). *Evolutionary Human Sciences*
 [Causal effect of psychopathy on partner well-being](https://doi.org/10.1111/jopy.70042)\
 Hissey, Eisenbarth, Hammond, Sibley & Bulbulia (2025). *Journal of Personality*
 
-[All publications](research.qmd)
+[Selected publications](research.qmd#selected-recent-publications)
 
 ## `religionmap.org`
 
@@ -125,7 +124,7 @@ When we're not doing causal inference, we maintain [`religionmap.org`](https://r
 
 ## Collaboration and teaching
 
-We welcome MA and PhD students interested in causal inference, longitudinal methods, religion, or social psychology, and we collaborate with researchers in New Zealand and abroad. We also teach causal inference and maintain open-source R packages including [`margot`](resources.qmd#r-packages) and [`boilerplate`](research.qmd#software). To discuss supervision or collaboration, email Joseph Bulbulia at [joseph.bulbulia@vuw.ac.nz](mailto:joseph.bulbulia@vuw.ac.nz). You can also meet our [inspiring Ottos](team.qmd#the-ottos).
+We welcome MA and PhD students interested in causal inference, longitudinal methods, religion, or social psychology, and we collaborate with researchers in New Zealand and abroad. We also teach causal inference and maintain open-source software, including the R packages [`margot`](resources.qmd#r-packages) and [`boilerplate`](research.qmd#software) and [`margot-rs`](research.qmd#software), an LMTP estimation engine written in Rust. To discuss supervision or collaboration, email Joseph Bulbulia at [joseph.bulbulia@vuw.ac.nz](mailto:joseph.bulbulia@vuw.ac.nz). You can also meet our [inspiring Ottos](team.qmd#the-ottos).
 
 ## Contact
 
