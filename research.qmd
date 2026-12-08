@@ -23,8 +23,7 @@ Joseph Bulbulia's complete publication record is maintained on [ORCID](https://o
 
 - **Religion, cooperation, and prosocial behavior: Methods and evidence for causality**  
   McCullough, M. E., Davis, D. E., & Bulbulia, J. A.  
-  *Religion, Brain & Behavior*, in press  
-  [Full Text](https://doi.org/10.1080/2153599X.2026.2695639)
+  *Religion, Brain & Behavior*, in press
 
 - **How work hours affect well-being: A target trial emulation**  
   Chong, B. X. S., Sibley, C. G., & Bulbulia, J. A.  
@@ -96,8 +95,8 @@ Joseph Bulbulia's complete publication record is maintained on [ORCID](https://o
 
 - **`margot`: MARGinal Observational Treatment-effects**  
   J. A. Bulbulia  
-  R package version 0.2.3, License: CC BY 4.0, 2024  
-  [Package Website](https://go-bayes.github.io/margot/) | [DOI](https://doi.org/10.5281/zenodo.10907724)
+  R package version 1.4.0, License: CC BY 4.0, 2026  
+  [Package Website](https://go-bayes.github.io/margot/) | [DOI](https://doi.org/10.5281/zenodo.24035111)
 
 - **`margot-rs`: Longitudinal modified treatment policy (LMTP) estimation in Rust, with an R client**  
   J. A. Bulbulia  
