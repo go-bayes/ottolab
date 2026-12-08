@@ -147,13 +147,57 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
 
     const options = {
-      valueNames: ['listing-id','listing-year','listing-date','listing-place','listing-title','listing-presenters','listing-event','listing-abstract','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-id','listing-year','listing-date','listing-place','listing-title','listing-presenters','listing-event','listing-abstract','listing-links','listing-cover',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-id","listing-year","listing-date","listing-place","listing-title","listing-presenters","listing-event","listing-abstract","listing-links"],
+      searchColumns: ["listing-id","listing-year","listing-date","listing-place","listing-title","listing-presenters","listing-event","listing-abstract","listing-links","listing-cover"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-talks-2025'] = new List('listing-talks-2025', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-talks-2024 .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-id','listing-year','listing-date','listing-place','listing-title','listing-presenters','listing-event','listing-cover','listing-abstract','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-id","listing-year","listing-date","listing-place","listing-title","listing-presenters","listing-event","listing-cover","listing-abstract","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-talks-2024'] = new List('listing-talks-2024', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-talks-2023 .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-id','listing-year','listing-date','listing-place','listing-title','listing-presenters','listing-event','listing-cover','listing-abstract','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-id","listing-year","listing-date","listing-place","listing-title","listing-presenters","listing-event","listing-cover","listing-abstract","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-talks-2023'] = new List('listing-talks-2023', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -460,8 +504,18 @@ window.Quarto = {
     <a class="dropdown-item" href="./presentations.html#apa-bier-2025">
  <span class="dropdown-text">Bier Award Lecture</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">2023</li>
+        <li>
+    <a class="dropdown-item" href="./presentations.html#iapr-2023">
+ <span class="dropdown-text">Godin Prize Lecture</span></a>
+  </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -502,6 +556,8 @@ window.Quarto = {
   <ul>
   <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2026</a></li>
   <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2025</a></li>
+  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2024</a></li>
+  <li><a href="#section-3" id="toc-section-3" class="nav-link" data-scroll-target="#section-3">2023</a></li>
   </ul>
 </nav>
     </div>
@@ -538,7 +594,7 @@ window.Quarto = {
 <div id="listing-talks-2026" class="quarto-listing quarto-listing-container-custom">
 <div class="talk-list">
 <article class="talk has-cover" id="aimos-2026">
-<p><a class="talk-cover" href="presentations/2026/aimos-2026-causal-diagrams-replication.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/aimos-2026-causal-diagrams-replication.webp" alt="" loading="lazy"></a></p>
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/aimos-2026-causal-diagrams-replication.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/aimos-2026-causal-diagrams-replication.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 30 November 2026, Wellington
@@ -556,12 +612,12 @@ Workshop, Association for Interdisciplinary Meta-Research and Open Science (AIMO
 A workshop on what a randomised experiment estimates and when it can mislead. Working from a planned virtual-reality experiment on fear and memory, it draws causal assumptions as diagrams, shows how dropout, adjustment after randomisation, measurement error and non-adherence can bias an experiment’s estimate, and explains why faithful replications in populations with different mixes of effect modifiers should produce different average effects.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="presentations/2026/aimos-2026-causal-diagrams-replication.pdf">Slides (PDF, 11 MB)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/aimos-2026-causal-diagrams-replication.pdf">Slides (PDF, 11 MB)</a>
 </p>
 </div>
 </article>
 <article class="talk has-cover" id="sasp-2026">
-<p><a class="talk-cover" href="presentations/2026/sasp-2026-questions-before-models.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sasp-2026-questions-before-models.webp" alt="" loading="lazy"></a></p>
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2026-questions-before-models.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sasp-2026-questions-before-models.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 28 November 2026, Christchurch
@@ -579,12 +635,12 @@ Symposium, Society of Australasian Social Psychologists (SASP) 2026
 Five talks in one session, combined in a single deck. Joseph Bulbulia opens with how to ask a causal question of panel data by emulating a target trial. Jessie Auckram asks whether lowering neighbourhood deprivation would improve meaning and life satisfaction; Mohammad Islam, whether lowering social dominance orientation would increase warmth towards twelve social groups; Mekonnen Tesfaw, whether attending religious services at least four times a month would improve wellbeing; and Donald Hine, whether believing that others will make sacrifices for the environment leads people to make sacrifices themselves. Joseph Bulbulia closes by comparing the four estimates.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="presentations/2026/sasp-2026-questions-before-models.pdf">Slides (PDF, 4.8 MB)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2026-questions-before-models.pdf">Slides (PDF, 4.8 MB)</a>
 </p>
 </div>
 </article>
 <article class="talk has-cover" id="lifecourse-2026">
-<p><a class="talk-cover" href="presentations/2026/lifecourse-2026-nzavs-cohort-showcase.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/lifecourse-2026-nzavs-cohort-showcase.webp" alt="" loading="lazy"></a></p>
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/lifecourse-2026-nzavs-cohort-showcase.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/lifecourse-2026-nzavs-cohort-showcase.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 24 November 2026, University of Otago, Christchurch
@@ -602,7 +658,7 @@ Cohort showcase, Symposium for New Zealand Longitudinal and Life Course Research
 A three-slide introduction to the NZAVS for the symposium’s cohort showcase. The NZAVS is a national panel that has surveyed New Zealand adults each year since 2009 and has included more than 70,000 participants. The slides trace how participants were retained and added across the waves from 2009 to 2020, describe who is surveyed, when and about what, and show how the lab uses the panel to emulate target trials.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="presentations/2026/lifecourse-2026-nzavs-cohort-showcase.pdf">Slides (PDF, 0.8 MB)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/lifecourse-2026-nzavs-cohort-showcase.pdf">Slides (PDF, 0.8 MB)</a>
 </p>
 </div>
 </article>
@@ -636,7 +692,8 @@ This full-day workshop introduced causal inference for observational social psyc
 </p>
 </div>
 </article>
-<article class="talk" id="sasp-2025">
+<article class="talk has-cover" id="sasp-2025">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-employer-gratitude-wellbeing.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sasp-2025-employer-gratitude-wellbeing.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 19 November 2025, University of Melbourne
@@ -645,7 +702,7 @@ This full-day workshop introduced causal inference for observational social psyc
 Does Employer Gratitude Improve Employee Well-being?
 </h3>
 <p class="talk-who">
-Zahle Stewart
+Zahle Wiseley
 </p>
 <p class="talk-event">
 Student presentation, SASP 2025 pre-conference workshop
@@ -654,11 +711,12 @@ Student presentation, SASP 2025 pre-conference workshop
 This presentation asks whether higher perceived employer gratitude improves employee well-being one year later. It uses longitudinal data from the New Zealand Attitudes and Values Study (NZAVS) to estimate effects across health, psychological, social, and life-reflective outcomes.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="https://www.dropbox.com/scl/fi/humnzsgo5blg7rrtvz3dt/Employer-Gratitude-and-Employee-Well-being.pdf?rlkey=oc4esqaip1loeaf7zt6eodx7n&amp;dl=0">Slides (PDF, Dropbox)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-employer-gratitude-wellbeing.pdf">Slides (PDF, 3.4 MB)</a>
 </p>
 </div>
 </article>
-<article class="talk" id="sasp-2025-robinson">
+<article class="talk has-cover" id="sasp-2025-robinson">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-religion-personality.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sasp-2025-religion-personality.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 19 November 2025, University of Melbourne
@@ -676,7 +734,7 @@ Student presentation, SASP 2025 pre-conference workshop
 This presentation investigates the causal relationship between religious service attendance and personality traits, asking whether religious participation affects personality development.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="https://www.dropbox.com/scl/fi/awse06fy0gh3vw208qo2b/Melbourne-Presentation-Religion-and-Personality-Hannah-Robinson.pdf?rlkey=no9p11rxzr79f049zeqwo8p1l&amp;dl=0">Slides (PDF, Dropbox)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-religion-personality.pdf">Slides (PDF, 2.4 MB)</a>
 </p>
 </div>
 </article>
@@ -702,7 +760,8 @@ A workshop on average and heterogeneous treatment effects, time-resolved confoun
 </p>
 </div>
 </article>
-<article class="talk" id="sparcc-day-2-ate-2025">
+<article class="talk has-cover" id="sparcc-day-2-ate-2025">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-ate-church-attendance-cooperation.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sparcc-2025-ate-church-attendance-cooperation.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 12 August 2025, Seventh College, UC San Diego
@@ -720,11 +779,12 @@ SPARCC Day 2 causal inference workshop
 This session covers average treatment effects in causal inference, using church attendance and cooperation in New Zealand panel data to work through confounding, selection bias, and temporal ordering.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="https://www.dropbox.com/scl/fo/7r6651nqozmdo8f1smqj5/AM7_oWlk9p11BGEvypojG10?rlkey=7onptof2aak3pagnzx9m0sk3a&amp;dl=0">Slides (PDF, Dropbox)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-ate-church-attendance-cooperation.pdf">Slides (PDF, 14 MB)</a>
 </p>
 </div>
 </article>
-<article class="talk" id="sparcc-day-2-hte-2025">
+<article class="talk has-cover" id="sparcc-day-2-hte-2025">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-hte-church-attendance.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sparcc-2025-hte-church-attendance.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 12 August 2025, Seventh College, UC San Diego
@@ -742,11 +802,12 @@ SPARCC Day 2 causal inference workshop
 This session moves from population averages to subgroup differences, using causal machine learning to ask how the effects of church attendance on well-being vary across people under the study’s causal assumptions.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="https://www.dropbox.com/scl/fi/op60chx25eypm36u30zo8/presentation.pdf?rlkey=ya244bljbj7y953p37sejgq0w&amp;dl=0">Slides (PDF, Dropbox)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-hte-church-attendance.pdf">Slides (PDF, 1.8 MB)</a>
 </p>
 </div>
 </article>
-<article class="talk" id="apa-bier-2025">
+<article class="talk has-cover" id="apa-bier-2025">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/apa-bier-2025-who-benefits-religious-attendance.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/apa-bier-2025-who-benefits-religious-attendance.webp" alt="" loading="lazy"></a></p>
 <div class="talk-body">
 <p class="talk-when">
 8 August 2025, Denver, Colorado
@@ -764,7 +825,92 @@ William Bier Interdisciplinary Award lecture, APA Division 36 Psychology of Reli
 We examine how the causal effects of religious participation on well-being and cooperation vary across different population subgroups, linking two literatures on religious attendance that have developed largely independently: health and cooperation.
 </p>
 <p class="talk-links">
-<a class="btn btn-primary" href="https://www.dropbox.com/scl/fi/ggs8mcnhdrzt67wlcoy99/index.html?rlkey=wuf0j6vp1jvzv0nodgvxx4m62&amp;dl=0">Slides (HTML, Dropbox)</a>
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/apa-bier-2025-who-benefits-religious-attendance.pdf">Slides (PDF, 4.1 MB)</a>
+</p>
+</div>
+</article>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">2024</h2>
+<div id="listing-talks-2024" class="quarto-listing quarto-listing-container-custom">
+<div class="talk-list">
+<article class="talk has-cover" id="metamelb-2024">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/metamelb-2024-three-wave-panel-designs.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/metamelb-2024-three-wave-panel-designs.webp" alt="" loading="lazy"></a></p>
+<div class="talk-body">
+<p class="talk-when">
+24 March 2024, Melbourne
+</p>
+<h3 class="talk-title anchored">
+Causal Inference in Three-Wave Panel Designs, with Illustrations from the New Zealand Attitudes and Values Study
+</h3>
+<p class="talk-who">
+Joseph A. Bulbulia
+</p>
+<p class="talk-event">
+MetaMelb 2024
+</p>
+<p class="talk-abstract">
+A talk in three parts. It sets out the key concepts of the potential outcomes framework for causal inference, reviews a modified outcome-wide design for three-wave panel data based on VanderWeele, Mathur and Chen (2020), and applies that design to panel data from the New Zealand Attitudes and Values Study.
+</p>
+<p class="talk-links">
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/metamelb-2024-three-wave-panel-designs.pdf">Slides (PDF, 1.0 MB)</a>
+</p>
+</div>
+</article>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="section-3" class="level2">
+<h2 class="anchored" data-anchor-id="section-3">2023</h2>
+<div id="listing-talks-2023" class="quarto-listing quarto-listing-container-custom">
+<div class="talk-list">
+<article class="talk has-cover" id="sasp-2023">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2023-causal-diagrams-guide.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/sasp-2023-causal-diagrams-guide.webp" alt="" loading="lazy"></a></p>
+<div class="talk-body">
+<p class="talk-when">
+26 November 2023, Noosa, Queensland
+</p>
+<h3 class="talk-title anchored">
+Causal Diagrams: A Guide for the Perplexed, with an Application to Social Consequences of Religious Service Attendance
+</h3>
+<p class="talk-who">
+Joseph A. Bulbulia
+</p>
+<p class="talk-event">
+SASP–ACPID 2023 joint conference
+</p>
+<p class="talk-abstract">
+An introduction to causal diagrams for social psychologists. It sets out rules for deciding which variables to condition on (common causes, common effects, mediators and instruments), shows how ordering measurements in panel data guards against reverse causation and collider bias, and applies the rules to the social consequences of religious service attendance.
+</p>
+<p class="talk-links">
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2023-causal-diagrams-guide.pdf">Slides (PDF, 5.5 MB)</a>
+</p>
+</div>
+</article>
+<article class="talk has-cover" id="iapr-2023">
+<p><a class="talk-cover" href="https://github.com/go-bayes/ottolab/releases/download/slides/iapr-2023-godin-religion-cooperation.pdf" tabindex="-1" aria-hidden="true"><img src="presentations/covers/iapr-2023-godin-religion-cooperation.webp" alt="" loading="lazy"></a></p>
+<div class="talk-body">
+<p class="talk-when">
+22 August 2023, Groningen
+</p>
+<h3 class="talk-title anchored">
+The Causal Effects of Religion on Cooperation: Evidence from a National Longitudinal Panel Study
+</h3>
+<p class="talk-who">
+Joseph A. Bulbulia
+</p>
+<p class="talk-event">
+Godin Prize lecture, International Association for the Psychology of Religion (IAPR) 2023
+</p>
+<p class="talk-abstract">
+The lecture reviews evolutionary theories of religion and cooperation, then presents evidence on the causal effects of religion on cooperation from the New Zealand Attitudes and Values Study (N ≈ 34,000), and closes with what the estimates imply for charitable giving in New Zealand.
+</p>
+<p class="talk-links">
+<a class="btn btn-primary" href="https://github.com/go-bayes/ottolab/releases/download/slides/iapr-2023-godin-religion-cooperation.pdf">Slides (PDF, 27 MB)</a>
 </p>
 </div>
 </article>
@@ -1398,20 +1544,43 @@ We examine how the causal effects of religious participation on well-being and c
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">    template: presentations/talk.ejs</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="co">    sort: false</span></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co">    date-format: "D MMMM YYYY"</span></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="an">resources:</span></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">  - presentations/2026/*.pdf</span></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co">  - presentations/covers/*.webp</span></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2026</span></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>::: {#talks-2026}</span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2025</span></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>::: {#talks-2025}</span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="co">  - id: talks-2024</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">    contents: presentations/talks.yml</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co">    include:</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="co">      year: "2024"</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="co">    template: presentations/talk.ejs</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="co">    sort: false</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="co">    date-format: "D MMMM YYYY"</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="co">  - id: talks-2023</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="co">    contents: presentations/talks.yml</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="co">    include:</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="co">      year: "2023"</span></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="co">    template: presentations/talk.ejs</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="co">    sort: false</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="co">    date-format: "D MMMM YYYY"</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="an">resources:</span></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co">  - presentations/covers/*.webp</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2026</span></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>::: {#talks-2026}</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2025</span></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>::: {#talks-2025}</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2024</span></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>::: {#talks-2024}</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2023</span></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>::: {#talks-2023}</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 

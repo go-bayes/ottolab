@@ -1,0 +1,98 @@
+# courses for teaching.qmd, newest first.
+# cover: a 1280 x 720 screenshot of the course site, resized to 720 px .webp.
+
+- id: psyc-434-2026
+  when: "Trimester 1, 2026"
+  place: Victoria University of Wellington
+  title: "PSYC 434: Conducting Research Across Cultures"
+  presenters: Joseph A. Bulbulia
+  event: School of Psychology
+  cover: teaching/covers/psyc-434-2026.webp
+  abstract: >-
+    Causal inference for cross-cultural psychology. Students learn to ask a causal question in comparative research before trying to answer it,
+    then how to design studies, analyse data and judge how confident to be about cause and effect.
+    The course also covers measurement across cultures and why statistical tests alone cannot show that a measure captures what it should,
+    statistical programming in R, and computing fundamentals: the command line, Git and GitHub.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/26-434/
+      primary: true
+
+- id: psyc-434-2025
+  when: "Trimester 1, 2025"
+  place: Victoria University of Wellington
+  title: "PSYC 434: Conducting Research Across Cultures"
+  presenters: Joseph A. Bulbulia
+  event: School of Psychology
+  cover: teaching/covers/psyc-434-2025.webp
+  abstract: >-
+    Causal diagrams for confounding, interaction, measurement and selection bias;
+    average and conditional average treatment effects, estimated with machine learning;
+    subgroup analysis; and measurement with factor analysis and multigroup confirmatory factor analysis, including where these methods fail.
+    Each week has an R component.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/psych-434-2025/
+      primary: true
+
+- id: psyc-434-2024
+  when: "Trimester 1, 2024"
+  place: Victoria University of Wellington
+  title: "PSYC 434: Conducting Research Across Cultures"
+  presenters: Joseph A. Bulbulia
+  event: School of Psychology
+  cover: teaching/covers/psyc-434-2024.webp
+  abstract: >-
+    Causal diagrams for confounding, interaction, measurement and selection bias,
+    followed by the key concepts of causal inference and the estimation of average treatment effects, with R throughout.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/psyc-434-2024/
+      primary: true
+
+- id: psyc-434-2023
+  when: "Trimester 1, 2023"
+  place: Victoria University of Wellington
+  title: "PSYC 434: Conducting Research Across Cultures"
+  presenters: Joseph A. Bulbulia
+  event: School of Psychology
+  cover: teaching/covers/psyc-434-2023.webp
+  abstract: >-
+    Asking questions in cross-cultural psychology; measurement and translation;
+    factor analysis, multigroup confirmatory factor analysis and partial invariance;
+    and causal graphs and causal estimation, with an introduction to R.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/psych-434-2023/
+      primary: true
+
+- id: psyc-423-2021
+  when: "Trimester 1, 2021"
+  place: Victoria University of Wellington
+  title: "PSYC 423: Culture and Social Behaviour"
+  presenters: Joseph A. Bulbulia
+  event: School of Psychology
+  cover: teaching/covers/psyc-423-2021.webp
+  abstract: >-
+    Cross-cultural social psychology, taught through religion.
+    Topics include evolutionary and developmental approaches, ritual and sacrifice, the cultural evolution of religions in the Pacific,
+    atheism, ecology and belief, and religious variation in New Zealand.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/psych-423/about.html
+      primary: true
+
+- id: psyc-447-2021
+  when: "Trimester 1, 2021"
+  place: Victoria University of Wellington
+  title: "PSYC 447: Methods in R"
+  presenters: Joseph A. Bulbulia and Johannes Karl
+  event: School of Psychology
+  cover: teaching/covers/psyc-447-2021.webp
+  abstract: >-
+    Research methods in R: RStudio, Git and R Markdown; visualisation; linear, generalised linear and multilevel models;
+    causal inference with directed acyclic graphs; and missing data and measurement error.
+  links:
+    - label: Course site
+      href: https://go-bayes.github.io/psych-447/
+      primary: true

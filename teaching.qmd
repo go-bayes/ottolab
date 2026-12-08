@@ -1,0 +1,14 @@
+---
+title: "Teaching"
+description: "Course websites for Joseph Bulbulia's courses at Victoria University of Wellington, newest first."
+listing:
+  - id: courses
+    contents: teaching/courses.yml
+    template: presentations/talk.ejs
+    sort: false
+resources:
+  - teaching/covers/*.webp
+---
+
+::: {#courses}
+:::

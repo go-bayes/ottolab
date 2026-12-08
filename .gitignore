@@ -58,3 +58,7 @@ package-lock.json
 /.quarto/
 
 **/*.quarto_ipynb
+
+# slide pdfs are hosted on google drive, not in git
+presentations/**/*.pdf
+docs/presentations/**/*.pdf

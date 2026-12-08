@@ -1,7 +1,9 @@
 # talks for presentations.qmd, newest first.
-# to add a talk: put the pdf in presentations/<year>/, a first-slide cover
-# (720 px wide .webp) in presentations/covers/, and an entry at the top here.
-# year must be quoted; it decides which section the talk appears under.
+# slide pdfs are not kept in git. to add a talk: attach the pdf to the
+# "slides" release (gh release upload slides <file> --repo go-bayes/ottolab)
+# and use its releases/download/slides/<file> url as the href. put a
+# first-slide cover (720 px wide .webp) in presentations/covers/ and an entry
+# at the top here. year must be quoted; it decides the section.
 
 - id: aimos-2026
   year: "2026"
@@ -18,7 +20,7 @@
     and explains why faithful replications in populations with different mixes of effect modifiers should produce different average effects.
   links:
     - label: "Slides (PDF, 11 MB)"
-      href: presentations/2026/aimos-2026-causal-diagrams-replication.pdf
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/aimos-2026-causal-diagrams-replication.pdf
       primary: true
 
 - id: sasp-2026
@@ -39,7 +41,7 @@
     Joseph Bulbulia closes by comparing the four estimates.
   links:
     - label: "Slides (PDF, 4.8 MB)"
-      href: presentations/2026/sasp-2026-questions-before-models.pdf
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2026-questions-before-models.pdf
       primary: true
 
 - id: lifecourse-2026
@@ -57,7 +59,7 @@
     and show how the lab uses the panel to emulate target trials.
   links:
     - label: "Slides (PDF, 0.8 MB)"
-      href: presentations/2026/lifecourse-2026-nzavs-cohort-showcase.pdf
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/lifecourse-2026-nzavs-cohort-showcase.pdf
       primary: true
 
 - id: sasp-workshop-2025
@@ -83,14 +85,15 @@
   date: 2025-11-19
   place: University of Melbourne
   title: "Does Employer Gratitude Improve Employee Well-being?"
-  presenters: Zahle Stewart
+  presenters: Zahle Wiseley
   event: Student presentation, SASP 2025 pre-conference workshop
+  cover: presentations/covers/sasp-2025-employer-gratitude-wellbeing.webp
   abstract: >-
     This presentation asks whether higher perceived employer gratitude improves employee well-being one year later.
     It uses longitudinal data from the New Zealand Attitudes and Values Study (NZAVS) to estimate effects across health, psychological, social, and life-reflective outcomes.
   links:
-    - label: "Slides (PDF, Dropbox)"
-      href: https://www.dropbox.com/scl/fi/humnzsgo5blg7rrtvz3dt/Employer-Gratitude-and-Employee-Well-being.pdf?rlkey=oc4esqaip1loeaf7zt6eodx7n&dl=0
+    - label: "Slides (PDF, 3.4 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-employer-gratitude-wellbeing.pdf
       primary: true
 
 - id: sasp-2025-robinson
@@ -100,12 +103,13 @@
   title: "Religion and Personality"
   presenters: Hannah Robinson
   event: Student presentation, SASP 2025 pre-conference workshop
+  cover: presentations/covers/sasp-2025-religion-personality.webp
   abstract: >-
     This presentation investigates the causal relationship between religious service attendance and personality traits,
     asking whether religious participation affects personality development.
   links:
-    - label: "Slides (PDF, Dropbox)"
-      href: https://www.dropbox.com/scl/fi/awse06fy0gh3vw208qo2b/Melbourne-Presentation-Religion-and-Personality-Hannah-Robinson.pdf?rlkey=no9p11rxzr79f049zeqwo8p1l&dl=0
+    - label: "Slides (PDF, 2.4 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-religion-personality.pdf
       primary: true
 
 - id: sparcc-day-2-2025
@@ -132,12 +136,13 @@
   title: "Average Treatment Effects: Church Attendance and Cooperation"
   presenters: Joseph A. Bulbulia
   event: SPARCC Day 2 causal inference workshop
+  cover: presentations/covers/sparcc-2025-ate-church-attendance-cooperation.webp
   abstract: >-
     This session covers average treatment effects in causal inference, using church attendance and cooperation in New Zealand panel data
     to work through confounding, selection bias, and temporal ordering.
   links:
-    - label: "Slides (PDF, Dropbox)"
-      href: https://www.dropbox.com/scl/fo/7r6651nqozmdo8f1smqj5/AM7_oWlk9p11BGEvypojG10?rlkey=7onptof2aak3pagnzx9m0sk3a&dl=0
+    - label: "Slides (PDF, 14 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-ate-church-attendance-cooperation.pdf
       primary: true
 
 - id: sparcc-day-2-hte-2025
@@ -147,12 +152,13 @@
   title: "Heterogeneous Treatment Effects: Who Benefits from Church Attendance?"
   presenters: Joseph A. Bulbulia
   event: SPARCC Day 2 causal inference workshop
+  cover: presentations/covers/sparcc-2025-hte-church-attendance.webp
   abstract: >-
     This session moves from population averages to subgroup differences, using causal machine learning to ask how the effects of church attendance
     on well-being vary across people under the study's causal assumptions.
   links:
-    - label: "Slides (PDF, Dropbox)"
-      href: https://www.dropbox.com/scl/fi/op60chx25eypm36u30zo8/presentation.pdf?rlkey=ya244bljbj7y953p37sejgq0w&dl=0
+    - label: "Slides (PDF, 1.8 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sparcc-2025-hte-church-attendance.pdf
       primary: true
 
 - id: apa-bier-2025
@@ -162,10 +168,63 @@
   title: "Who Benefits from Religious Attendance? Heterogeneous Causal Effects on Well-being and Cooperation in New Zealand"
   presenters: Joseph A. Bulbulia
   event: William Bier Interdisciplinary Award lecture, APA Division 36 Psychology of Religion
+  cover: presentations/covers/apa-bier-2025-who-benefits-religious-attendance.webp
   abstract: >-
     We examine how the causal effects of religious participation on well-being and cooperation vary across different population subgroups,
     linking two literatures on religious attendance that have developed largely independently: health and cooperation.
   links:
-    - label: "Slides (HTML, Dropbox)"
-      href: https://www.dropbox.com/scl/fi/ggs8mcnhdrzt67wlcoy99/index.html?rlkey=wuf0j6vp1jvzv0nodgvxx4m62&dl=0
+    - label: "Slides (PDF, 4.1 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/apa-bier-2025-who-benefits-religious-attendance.pdf
+      primary: true
+
+- id: metamelb-2024
+  year: "2024"
+  date: 2024-03-24
+  place: Melbourne
+  title: "Causal Inference in Three-Wave Panel Designs, with Illustrations from the New Zealand Attitudes and Values Study"
+  presenters: Joseph A. Bulbulia
+  event: MetaMelb 2024
+  cover: presentations/covers/metamelb-2024-three-wave-panel-designs.webp
+  abstract: >-
+    A talk in three parts. It sets out the key concepts of the potential outcomes framework for causal inference,
+    reviews a modified outcome-wide design for three-wave panel data based on VanderWeele, Mathur and Chen (2020),
+    and applies that design to panel data from the New Zealand Attitudes and Values Study.
+  links:
+    - label: "Slides (PDF, 1.0 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/metamelb-2024-three-wave-panel-designs.pdf
+      primary: true
+
+- id: sasp-2023
+  year: "2023"
+  date: 2023-11-26
+  place: Noosa, Queensland
+  title: "Causal Diagrams: A Guide for the Perplexed, with an Application to Social Consequences of Religious Service Attendance"
+  presenters: Joseph A. Bulbulia
+  event: SASP–ACPID 2023 joint conference
+  cover: presentations/covers/sasp-2023-causal-diagrams-guide.webp
+  abstract: >-
+    An introduction to causal diagrams for social psychologists.
+    It sets out rules for deciding which variables to condition on (common causes, common effects, mediators and instruments),
+    shows how ordering measurements in panel data guards against reverse causation and collider bias,
+    and applies the rules to the social consequences of religious service attendance.
+  links:
+    - label: "Slides (PDF, 5.5 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2023-causal-diagrams-guide.pdf
+      primary: true
+
+- id: iapr-2023
+  year: "2023"
+  date: 2023-08-22
+  place: Groningen
+  title: "The Causal Effects of Religion on Cooperation: Evidence from a National Longitudinal Panel Study"
+  presenters: Joseph A. Bulbulia
+  event: Godin Prize lecture, International Association for the Psychology of Religion (IAPR) 2023
+  cover: presentations/covers/iapr-2023-godin-religion-cooperation.webp
+  abstract: >-
+    The lecture reviews evolutionary theories of religion and cooperation,
+    then presents evidence on the causal effects of religion on cooperation from the New Zealand Attitudes and Values Study (N ≈ 34,000),
+    and closes with what the estimates imply for charitable giving in New Zealand.
+  links:
+    - label: "Slides (PDF, 27 MB)"
+      href: https://github.com/go-bayes/ottolab/releases/download/slides/iapr-2023-godin-religion-cooperation.pdf
       primary: true

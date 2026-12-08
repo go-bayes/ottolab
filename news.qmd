@@ -170,9 +170,9 @@ The lab travelled to Melbourne for SASP 2025, where Joseph Bulbulia ran a full-d
 
 Two lab students presented their causal analyses:
 
-- **Zahle Stewart**: *Does Employer Gratitude Improve Employee Well-being?* (NZAVS). [Slides (PDF)](https://www.dropbox.com/scl/fi/humnzsgo5blg7rrtvz3dt/Employer-Gratitude-and-Employee-Well-being.pdf?rlkey=oc4esqaip1loeaf7zt6eodx7n&dl=0)
+- **Zahle Wiseley**: *Does Employer Gratitude Improve Employee Well-being?* (NZAVS). [Slides (PDF)](https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-employer-gratitude-wellbeing.pdf)
 
-- **Hannah Robinson**: *Religion and Personality* (NZAVS). [Slides (PDF)](https://www.dropbox.com/scl/fi/awse06fy0gh3vw208qo2b/Melbourne-Presentation-Religion-and-Personality-Hannah-Robinson.pdf?rlkey=no9p11rxzr79f049zeqwo8p1l&dl=0)
+- **Hannah Robinson**: *Religion and Personality* (NZAVS). [Slides (PDF)](https://github.com/go-bayes/ottolab/releases/download/slides/sasp-2025-religion-personality.pdf)
 
 Collaborator **Dr Usman Afzali** (University of Otago, Muslim Flourishing Study) also presented on Muslim community-making and resilience in New Zealand.
 

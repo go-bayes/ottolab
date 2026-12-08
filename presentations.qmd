@@ -16,8 +16,21 @@ listing:
     template: presentations/talk.ejs
     sort: false
     date-format: "D MMMM YYYY"
+  - id: talks-2024
+    contents: presentations/talks.yml
+    include:
+      year: "2024"
+    template: presentations/talk.ejs
+    sort: false
+    date-format: "D MMMM YYYY"
+  - id: talks-2023
+    contents: presentations/talks.yml
+    include:
+      year: "2023"
+    template: presentations/talk.ejs
+    sort: false
+    date-format: "D MMMM YYYY"
 resources:
-  - presentations/2026/*.pdf
   - presentations/covers/*.webp
 ---
 
@@ -29,4 +42,14 @@ resources:
 ## 2025
 
 ::: {#talks-2025}
+:::
+
+## 2024
+
+::: {#talks-2024}
+:::
+
+## 2023
+
+::: {#talks-2023}
 :::

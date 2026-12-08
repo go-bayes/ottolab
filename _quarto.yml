@@ -54,6 +54,12 @@ website:
             href: presentations.qmd#sasp-2025
           - text: "Bier Award Lecture"
             href: presentations.qmd#apa-bier-2025
+          - text: "---"
+          - text: "2023"
+          - text: "Godin Prize Lecture"
+            href: presentations.qmd#iapr-2023
+      - text: "Teaching"
+        href: teaching.qmd
     right:
       - icon: github
         href: "https://github.com/go-bayes"
