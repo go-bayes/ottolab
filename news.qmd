@@ -25,10 +25,10 @@ In a run with version 0.3.0 on about 40,000 records, `margot-rs` estimated the e
 At the Association for Interdisciplinary Meta-Research and Open Science conference (AIMOS), three lab members used data from the New Zealand Attitudes and Values Study (NZAVS) to ask what might happen under a change that nobody assigned in an experiment.
 
 - **Mohammad Islam** posed a question about whether weakening people’s preference for a social hierarchy would increase their warmth towards different groups.
-- **Mekonnen Tsehay** asked whether attending religious services at least weekly would improve wellbeing. His answer is that we still don’t know. Even in our massive dataset, too few participants had the attendance histories needed to estimate the effect reliably.
+- **Mekonnen Tesfaw** asked whether attending religious services at least weekly would improve wellbeing. His answer is that we still don’t know. Even in our massive dataset, too few participants had the attendance histories needed to estimate the effect reliably.
 - **Putri P. Siahaan** considered a "chicken and egg question" about religion. Presumably religious identification and religious attendance affect each other. Longitudinal data just expose associations (longitudinally). How can we answer causal questions?  We begin by asking them. After stating two well-defined questions, Putri estimates that stopping religious attendance weakens religious identification, and that lowering religious identification reduces later attendance. In both studies she quantified magnitudes of causal effect. These problems would appear to be elusive, but Putri explains how easily confusion dissipates when we ask well-defined questions within the framework of target trial emulation.
 
-Joseph Bulbulia ran a workshop on how to specify the trial that a study aims to emulate. He worked through what happens to an estimate when some participants stop responding. [AIMOS conference](https://www.aimos2026.org/)
+Joseph Bulbulia ran a workshop on how to specify the trial that a study aims to emulate. He worked through what happens to an estimate when some participants stop responding. [AIMOS conference](https://www.aimos2026.org/) · [Workshop slides](presentations.qmd#aimos-2026)
 
 ![Joseph Bulbulia teaching at the AIMOS workshop. Photo courtesy of Mohammad Islam.](images/news/2026-lab-update/aimos-joseph-bulbulia.webp){width=60% fig-alt="Joseph Bulbulia points to a diagram during the AIMOS workshop."}
 
@@ -38,12 +38,12 @@ Joseph Bulbulia ran a workshop on how to specify the trial that a study aims to 
 
 **28 November 2026 | Christchurch**
 
-At the Society of Australasian Social Psychologists conference, we gave five talks in one session. Joseph Bulbulia opened our *Questions Before Models* symposium by explaining how to use the target trial framework to estimate causal effects from observational data. This framework is popular in epidemiology but is rarely used in the psychological sciences (outside our lab). Four speakers then put target trial emulation to work. Jessie Auckram asked whether reducing neighbourhood deprivation would improve people’s sense of meaning and satisfaction with life. Mohammad Islam examined whether reducing a preference for group hierarchy would increase warmth towards twelve social groups. Mekonnen Tsehay examined religious attendance and wellbeing. Don Hine considered whether believing that others would make sacrifices for the environment changes what people are willing to give up themselves. [SASP conference programme](https://liewk.github.io/sasp2026-programme/)
+At the Society of Australasian Social Psychologists conference, we gave five talks in one session. Joseph Bulbulia opened our *Questions Before Models* symposium by explaining how to use the target trial framework to estimate causal effects from observational data. This framework is popular in epidemiology but is rarely used in the psychological sciences (outside our lab). Four speakers then put target trial emulation to work. Jessie Auckram asked whether reducing neighbourhood deprivation would improve people’s sense of meaning and satisfaction with life. Mohammad Islam examined whether reducing a preference for group hierarchy would increase warmth towards twelve social groups. Mekonnen Tesfaw examined religious attendance and wellbeing. Don Hine considered whether believing that others would make sacrifices for the environment changes what people are willing to give up themselves. [SASP conference programme](https://liewk.github.io/sasp2026-programme/) · [Symposium slides](presentations.qmd#sasp-2026)
 
 ::: {layout-ncol=3}
 ![Jessie Auckram presents her study of neighbourhood deprivation.](images/news/2026-lab-update/sasp-jessie-auckram.webp){fig-alt="Jessie Auckram stands at the lectern beside a slide showing her study design."}
 
-![Mekonnen Tsehay presents his study of religious attendance and wellbeing.](images/news/2026-lab-update/sasp-mekonnen-tsehay.webp){fig-alt="Mekonnen Tsehay introduces his study at the SASP symposium."}
+![Mekonnen Tesfaw presents his study of religious attendance and wellbeing.](images/news/2026-lab-update/sasp-mekonnen-tsehay.webp){fig-alt="Mekonnen Tesfaw introduces his study at the SASP symposium."}
 
 ![Mohammad Islam presents his study of group hierarchy and intergroup warmth.](images/news/2026-lab-update/sasp-mohammad-islam.webp){fig-alt="Mohammad Islam gestures as he speaks at the SASP lectern."}
 :::
@@ -54,7 +54,7 @@ At the Society of Australasian Social Psychologists conference, we gave five tal
 
 **24 November 2026 | University of Otago, Christchurch**
 
-Joseph Bulbulia introduced the NZAVS at the Symposium for New Zealand Longitudinal and Life Course Research. In the cohort showcase at Wai Ora, he described how the study has surveyed New Zealand adults each year since 2009 and how the lab uses repeated survey responses to emulate trials. [About the NZAVS](https://nzattitudesandvalues.org/)
+Joseph Bulbulia introduced the NZAVS at the Symposium for New Zealand Longitudinal and Life Course Research. In the cohort showcase at Wai Ora, he described how the study has surveyed New Zealand adults each year since 2009 and how the lab uses repeated survey responses to emulate trials. [About the NZAVS](https://nzattitudesandvalues.org/) · [Slides](presentations.qmd#lifecourse-2026)
 
 ---
 
@@ -64,7 +64,7 @@ Joseph Bulbulia introduced the NZAVS at the Symposium for New Zealand Longitudin
 
 We published the plans and analysis code for seven studies using the NZAVS. The registrations specify which interventions each study compares, who is eligible, and how we estimate the effects.
 
-- **Mekonnen Tsehay** asks whether attending religious services at least weekly improves wellbeing among people who already attend. [Registration](https://doi.org/10.5281/zenodo.24034666)
+- **Mekonnen Tesfaw** asks whether attending religious services at least weekly improves wellbeing among people who already attend. [Registration](https://doi.org/10.5281/zenodo.24034666)
 - **Jessie Auckram** asks whether reducing neighbourhood deprivation improves wellbeing, including people’s sense of meaning and satisfaction with life. [Registration](https://doi.org/10.5281/zenodo.23995629)
 - **Mohammad Islam** asks whether a lower preference for group hierarchy increases warmth towards different groups. [Registration and amendments](https://doi.org/10.5281/zenodo.23930401)
 - **Putri P. Siahaan** asks how stopping religious attendance affects religious identification and how reducing religious identification affects attendance. [Stopping attendance](https://doi.org/10.5281/zenodo.23485128) · [Reducing identification](https://doi.org/10.5281/zenodo.23484471)
@@ -152,7 +152,7 @@ Dr Inkuk Kim has taken up a postdoctoral fellowship with [Don E. Davis](https://
 
 **January 2026 | Victoria University of Wellington**
 
-Mekonnen Tsehay and Mohammad Islam have started their PhDs in the lab.
+Mekonnen Tesfaw and Mohammad Islam have started their PhDs in the lab.
 
 Mekonnen is from Ethiopia and is estimating the causal effects of religious ritual behaviours on health and well-being among religiously identified New Zealanders.
 

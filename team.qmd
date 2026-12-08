@@ -97,12 +97,12 @@ Mohammad is estimating the causal effects of Right-Wing Authoritarianism and Soc
 
 ::::
 
-### Mekonnen Tsehay
+### Mekonnen Tesfaw
 
 :::: {.columns}
 
 ::: {.column width="25%"}
-![Mekonnen Tsehay](images/team/Mekonnen.jpg){.team-photo}
+![Mekonnen Tesfaw](images/team/Mekonnen.jpg){.team-photo}
 :::
 
 ::: {.column width="75%"}

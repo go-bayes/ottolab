@@ -1,0 +1,19 @@
+<div class="talk-list">
+<% for (const item of items) { %>
+<article class="talk<%= item.cover ? ' has-cover' : '' %>" id="<%= item.id %>">
+<% if (item.cover) { %>
+<a class="talk-cover" href="<%= item.links[0].href %>" tabindex="-1" aria-hidden="true"><img src="<%= item.cover %>" alt="" loading="lazy"></a>
+<% } %>
+<div class="talk-body">
+<p class="talk-when"><%= item.date %>, <%= item.place %></p>
+<h3 class="talk-title"><%= item.title %></h3>
+<p class="talk-who"><%= item.presenters %></p>
+<p class="talk-event"><%= item.event %></p>
+<p class="talk-abstract"><%= item.abstract %></p>
+<p class="talk-links">
+<% for (const link of item.links) { %><a class="btn <%= link.primary ? 'btn-primary' : 'btn-secondary' %>" href="<%= link.href %>"><%= link.label %></a>
+<% } %></p>
+</div>
+</article>
+<% } %>
+</div>

@@ -2114,3 +2114,102 @@ body.blog-index .listing-no-matching {
   color: var(--ink-faint);
   padding: 1.5rem 0;
 }
+
+
+/* presentations: one entry per talk, built from presentations/talks.yml.
+   the first slide stands in for the talk, framed like a screen */
+.talk-list {
+  margin: 0.5rem 0 2.5rem;
+}
+
+.talk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--hair-soft);
+  scroll-margin-top: 5rem;
+}
+
+.talk.has-cover {
+  grid-template-columns: 14rem minmax(0, 1fr);
+}
+
+.talk:first-child {
+  border-top: 0;
+  padding-top: 0.75rem;
+}
+
+.talk-cover {
+  display: block;
+  align-self: start;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.talk-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+}
+
+.talk-cover:hover {
+  border-color: var(--accent-fill);
+}
+
+.talk-body > p {
+  margin: 0;
+}
+
+.talk-when {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+  margin-bottom: 0.4rem !important;
+}
+
+.talk-title {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin: 0 0 0.45rem;
+}
+
+.talk-who {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.talk-event {
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.talk-abstract {
+  max-width: var(--prose-max-width);
+  color: var(--ink-soft);
+  margin: 0.8rem 0 1rem !important;
+}
+
+.talk-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .talk.has-cover {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .talk-cover {
+    max-width: 22rem;
+  }
+}

@@ -43,6 +43,12 @@ website:
           - text: "All Presentations"
             href: presentations.qmd
           - text: "---"
+          - text: "2026"
+          - text: "AIMOS Workshop"
+            href: presentations.qmd#aimos-2026
+          - text: "SASP Symposium"
+            href: presentations.qmd#sasp-2026
+          - text: "---"
           - text: "2025"
           - text: "SASP: Student Presentations"
             href: presentations.qmd#sasp-2025

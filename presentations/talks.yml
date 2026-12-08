@@ -1,0 +1,171 @@
+# talks for presentations.qmd, newest first.
+# to add a talk: put the pdf in presentations/<year>/, a first-slide cover
+# (720 px wide .webp) in presentations/covers/, and an entry at the top here.
+# year must be quoted; it decides which section the talk appears under.
+
+- id: aimos-2026
+  year: "2026"
+  date: 2026-11-30
+  place: Wellington
+  title: "Causal Diagrams, Study Design, and the Limitations of Replication"
+  presenters: Joseph A. Bulbulia
+  event: Workshop, Association for Interdisciplinary Meta-Research and Open Science (AIMOS) 2026
+  cover: presentations/covers/aimos-2026-causal-diagrams-replication.webp
+  abstract: >-
+    A workshop on what a randomised experiment estimates and when it can mislead.
+    Working from a planned virtual-reality experiment on fear and memory, it draws causal assumptions as diagrams,
+    shows how dropout, adjustment after randomisation, measurement error and non-adherence can bias an experiment's estimate,
+    and explains why faithful replications in populations with different mixes of effect modifiers should produce different average effects.
+  links:
+    - label: "Slides (PDF, 11 MB)"
+      href: presentations/2026/aimos-2026-causal-diagrams-replication.pdf
+      primary: true
+
+- id: sasp-2026
+  year: "2026"
+  date: 2026-11-28
+  place: Christchurch
+  title: "Questions Before Models"
+  presenters: Joseph A. Bulbulia, Jessie Auckram, Mohammad Q. Islam, Mekonnen Tesfaw and Donald W. Hine
+  event: Symposium, Society of Australasian Social Psychologists (SASP) 2026
+  cover: presentations/covers/sasp-2026-questions-before-models.webp
+  abstract: >-
+    Five talks in one session, combined in a single deck.
+    Joseph Bulbulia opens with how to ask a causal question of panel data by emulating a target trial.
+    Jessie Auckram asks whether lowering neighbourhood deprivation would improve meaning and life satisfaction;
+    Mohammad Islam, whether lowering social dominance orientation would increase warmth towards twelve social groups;
+    Mekonnen Tesfaw, whether attending religious services at least four times a month would improve wellbeing;
+    and Donald Hine, whether believing that others will make sacrifices for the environment leads people to make sacrifices themselves.
+    Joseph Bulbulia closes by comparing the four estimates.
+  links:
+    - label: "Slides (PDF, 4.8 MB)"
+      href: presentations/2026/sasp-2026-questions-before-models.pdf
+      primary: true
+
+- id: lifecourse-2026
+  year: "2026"
+  date: 2026-11-24
+  place: University of Otago, Christchurch
+  title: "The New Zealand Attitudes and Values Study"
+  presenters: Joseph A. Bulbulia
+  event: Cohort showcase, Symposium for New Zealand Longitudinal and Life Course Research
+  cover: presentations/covers/lifecourse-2026-nzavs-cohort-showcase.webp
+  abstract: >-
+    A three-slide introduction to the NZAVS for the symposium's cohort showcase.
+    The NZAVS is a national panel that has surveyed New Zealand adults each year since 2009 and has included more than 70,000 participants.
+    The slides trace how participants were retained and added across the waves from 2009 to 2020, describe who is surveyed, when and about what,
+    and show how the lab uses the panel to emulate target trials.
+  links:
+    - label: "Slides (PDF, 0.8 MB)"
+      href: presentations/2026/lifecourse-2026-nzavs-cohort-showcase.pdf
+      primary: true
+
+- id: sasp-workshop-2025
+  year: "2025"
+  date: 2025-11-19
+  place: University of Melbourne
+  title: "Beyond Correlation: A Practical Introduction to Causal Inference in Observational Social Psychology"
+  presenters: Joseph A. Bulbulia
+  event: SASP 2025 pre-conference workshop
+  abstract: >-
+    This full-day workshop introduced causal inference for observational social psychology, with an emphasis on clearly formulated causal questions,
+    identification assumptions, doubly robust estimation, and heterogeneous treatment effects.
+    The workshop site includes lecture notes, exercises, and setup instructions for the causalworkshop package.
+  links:
+    - label: Workshop site
+      href: https://go-bayes.github.io/2025-workshop-ci-sasp/
+      primary: true
+    - label: Repository
+      href: https://github.com/go-bayes/2025-workshop-ci-sasp
+
+- id: sasp-2025
+  year: "2025"
+  date: 2025-11-19
+  place: University of Melbourne
+  title: "Does Employer Gratitude Improve Employee Well-being?"
+  presenters: Zahle Stewart
+  event: Student presentation, SASP 2025 pre-conference workshop
+  abstract: >-
+    This presentation asks whether higher perceived employer gratitude improves employee well-being one year later.
+    It uses longitudinal data from the New Zealand Attitudes and Values Study (NZAVS) to estimate effects across health, psychological, social, and life-reflective outcomes.
+  links:
+    - label: "Slides (PDF, Dropbox)"
+      href: https://www.dropbox.com/scl/fi/humnzsgo5blg7rrtvz3dt/Employer-Gratitude-and-Employee-Well-being.pdf?rlkey=oc4esqaip1loeaf7zt6eodx7n&dl=0
+      primary: true
+
+- id: sasp-2025-robinson
+  year: "2025"
+  date: 2025-11-19
+  place: University of Melbourne
+  title: "Religion and Personality"
+  presenters: Hannah Robinson
+  event: Student presentation, SASP 2025 pre-conference workshop
+  abstract: >-
+    This presentation investigates the causal relationship between religious service attendance and personality traits,
+    asking whether religious participation affects personality development.
+  links:
+    - label: "Slides (PDF, Dropbox)"
+      href: https://www.dropbox.com/scl/fi/awse06fy0gh3vw208qo2b/Melbourne-Presentation-Religion-and-Personality-Hannah-Robinson.pdf?rlkey=no9p11rxzr79f049zeqwo8p1l&dl=0
+      primary: true
+
+- id: sparcc-day-2-2025
+  year: "2025"
+  date: 2025-08-12
+  place: Seventh College, UC San Diego
+  title: "Beyond Averages: Heterogeneous Treatment Effects"
+  presenters: Joseph A. Bulbulia
+  event: SPARCC Day 2 causal inference workshop
+  abstract: >-
+    A workshop on average and heterogeneous treatment effects, time-resolved confounding, measurement error,
+    and R workflows using the causalworkshop package.
+  links:
+    - label: Workshop site
+      href: https://go-bayes.github.io/sparcc-day-2/
+      primary: true
+    - label: Repository
+      href: https://github.com/go-bayes/sparcc-day-2
+
+- id: sparcc-day-2-ate-2025
+  year: "2025"
+  date: 2025-08-12
+  place: Seventh College, UC San Diego
+  title: "Average Treatment Effects: Church Attendance and Cooperation"
+  presenters: Joseph A. Bulbulia
+  event: SPARCC Day 2 causal inference workshop
+  abstract: >-
+    This session covers average treatment effects in causal inference, using church attendance and cooperation in New Zealand panel data
+    to work through confounding, selection bias, and temporal ordering.
+  links:
+    - label: "Slides (PDF, Dropbox)"
+      href: https://www.dropbox.com/scl/fo/7r6651nqozmdo8f1smqj5/AM7_oWlk9p11BGEvypojG10?rlkey=7onptof2aak3pagnzx9m0sk3a&dl=0
+      primary: true
+
+- id: sparcc-day-2-hte-2025
+  year: "2025"
+  date: 2025-08-12
+  place: Seventh College, UC San Diego
+  title: "Heterogeneous Treatment Effects: Who Benefits from Church Attendance?"
+  presenters: Joseph A. Bulbulia
+  event: SPARCC Day 2 causal inference workshop
+  abstract: >-
+    This session moves from population averages to subgroup differences, using causal machine learning to ask how the effects of church attendance
+    on well-being vary across people under the study's causal assumptions.
+  links:
+    - label: "Slides (PDF, Dropbox)"
+      href: https://www.dropbox.com/scl/fi/op60chx25eypm36u30zo8/presentation.pdf?rlkey=ya244bljbj7y953p37sejgq0w&dl=0
+      primary: true
+
+- id: apa-bier-2025
+  year: "2025"
+  date: 2025-08-08
+  place: Denver, Colorado
+  title: "Who Benefits from Religious Attendance? Heterogeneous Causal Effects on Well-being and Cooperation in New Zealand"
+  presenters: Joseph A. Bulbulia
+  event: William Bier Interdisciplinary Award lecture, APA Division 36 Psychology of Religion
+  abstract: >-
+    We examine how the causal effects of religious participation on well-being and cooperation vary across different population subgroups,
+    linking two literatures on religious attendance that have developed largely independently: health and cooperation.
+  links:
+    - label: "Slides (HTML, Dropbox)"
+      href: https://www.dropbox.com/scl/fi/ggs8mcnhdrzt67wlcoy99/index.html?rlkey=wuf0j6vp1jvzv0nodgvxx4m62&dl=0
+      primary: true
