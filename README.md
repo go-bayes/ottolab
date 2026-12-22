@@ -18,3 +18,7 @@ quarto preview       # local preview with live reload
 ```
 
 GitHub Pages serves the site from the `main` branch `/docs` folder.
+
+## Describing incremental propensity score results
+
+For δ > 1, our incremental propensity score interventions divide the probability of *not* being in the target state by δ (the risk-ratio form in the `lmtp` R package). Describe δ = 5 as dividing a baseline non-attender's probability of non-attendance by five. Do not describe it as a fivefold increase in the chance, or the odds, of attending.
